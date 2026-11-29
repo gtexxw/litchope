@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f7f4" />
+    <meta name="description" content="Uma curadoria independente de produtos e achados selecionados pela Litch." />
+    <title>Litch — achados selecionados</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./products.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="#inicio" aria-label="Litch, início">litch<span>.</span></a>
+        <span class="header-note">escolhendo o certo</span>
+        <nav class="category-nav" aria-label="Categorias do catálogo">
+          <a href="#natal" data-section-link="natal" aria-current="location">Natal</a>
+          <a href="#diversos" data-section-link="diversos">Diversos <span>&amp; Periféricos</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="inicio" class="page-shell">
+      <section class="intro" aria-labelledby="intro-title">
+        <p class="eyebrow"><span class="eyebrow-line"></span> OBJETOS PARA DESCOBRIR</p>
+        <div class="intro-layout">
+          <h1 id="intro-title">Achados,<br />escolhidos com<br class="mobile-break" /> cuidado<span class="title-period">.</span></h1>
+          <div class="intro-aside">
+            <p>Uma curadoria independente de produtos para a casa, o setup e a rotina.</p>
+            <a href="#natal" class="discover-link">Explorar seleção <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog category-section christmas-section" id="natal" aria-labelledby="natal-title">
+        <div class="section-heading">
+          <div class="section-title-group">
+            <p class="eyebrow section-eyebrow">01 <span class="eyebrow-line"></span> EDIÇÃO SAZONAL</p>
+            <h2 id="natal-title">Natal</h2>
+          </div>
+          <span class="item-count" id="natal-count" aria-live="polite"></span>
+        </div>
+        <div class="product-grid" id="natal-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="catalog category-section" id="diversos" aria-labelledby="diversos-title">
+        <div class="section-heading">
+          <div class="section-title-group">
+            <p class="eyebrow section-eyebrow">02 <span class="eyebrow-line"></span> TECNOLOGIA &amp; DESCOBERTAS</p>
+            <h2 id="diversos-title">Diversos <span>&amp; Periféricos</span></h2>
+          </div>
+          <span class="item-count" id="diversos-count" aria-live="polite"></span>
+        </div>
+        <div class="product-grid" id="diversos-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="footer-mark" href="#inicio">litch<span>.</span></a>
+        <p>Alguns links podem gerar comissão, sem custo extra para você.</p>
+        <span class="copyright">© <span id="year"></span> Litch</span>
+      </div>
+    </footer>
+  </body>
+</html>
