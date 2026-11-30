@@ -65,8 +65,13 @@
     link.href = product.url;
     link.target = "_blank";
     link.rel = "sponsored noopener noreferrer";
-    link.setAttribute("aria-label", `Ver ${product.name} (abre em nova aba)`);
-    link.innerHTML = '<span>Ver produto</span><span class="arrow" aria-hidden="true">↗</span>';
+    const store = product.store || (product.url.includes("meli.la") ? "mercado-livre" : "shopee");
+    const storeName = store === "mercado-livre" ? "Mercado Livre" : "Shopee";
+    link.setAttribute("aria-label", `Comprar ${product.name} na ${storeName} (abre em nova aba)`);
+    const logo = document.createElement("img");
+    logo.src = store === "mercado-livre" ? "./images/mercado-livre.png" : "./images/shopee.png";
+    logo.alt = storeName;
+    link.append(logo);
     details.append(link);
 
     if (product.productUrl) {

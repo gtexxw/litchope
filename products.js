@@ -57,6 +57,7 @@ window.LITCH_PRODUCTS = [
   {
     category: "natal",
     name: "Árvore De Natal",
+    price: "R$ 180,41",
     image: "./images/arvore-de-natal.webp",
     imageAlt: "Árvore de Natal decorada em uma sala",
     url: "https://s.shopee.com.br/4LLJcW7BfQ"
@@ -78,5 +79,68 @@ window.LITCH_PRODUCTS = [
     name: "Tablet infantil ATMPC",
     image: "./images/tablet-infantil-atmpc.png",
     url: "https://s.shopee.com.br/4LLJcHzVPo"
+  },
+  {
+    category: "natal",
+    name: "Aramado grosso natalino",
+    price: "R$ 47,21",
+    image: "./images/aramado-grosso-ML.webp",
+    imageAlt: "Aramado grosso decorativo para o Natal",
+    store: "mercado-livre",
+    url: "https://meli.la/2VhZVQA"
+  },
+  {
+    category: "natal",
+    name: "Árvore de Natal decorativa",
+    price: "R$ 94,89",
+    image: "./images/arvore-natalina-ML.webp",
+    imageAlt: "Árvore de Natal decorada",
+    store: "mercado-livre",
+    url: "https://meli.la/1TUC6Tq"
+  },
+  {
+    category: "natal",
+    name: "Bolinhas natalinas",
+    price: "R$ 18,88",
+    image: "./images/bolnhas-natalinas-ML.webp",
+    imageAlt: "Bolinhas para decoração de árvore de Natal",
+    store: "mercado-livre",
+    url: "https://meli.la/1WRQUby"
+  },
+  {
+    category: "natal",
+    name: "Noel na escada decorativo",
+    price: "R$ 69,25",
+    image: "./images/noel-na-escada-ML.webp",
+    imageAlt: "Papai Noel decorativo em uma escada",
+    store: "mercado-livre",
+    url: "https://meli.la/16Zwdxn"
+  },
+  {
+    category: "natal",
+    name: "Pelúcias natalinas",
+    price: "R$ 42,74",
+    image: "./images/pelucias-natalinas-ML.webp",
+    imageAlt: "Pelúcias decorativas de Natal",
+    store: "mercado-livre",
+    url: "https://meli.la/2wrJwf2"
+  },
+  {
+    category: "natal",
+    name: "Trenó natalino decorativo",
+    price: "R$ 118,15",
+    image: "./images/treno-natalino-ML.webp",
+    imageAlt: "Trenó decorativo de Natal",
+    store: "mercado-livre",
+    url: "https://meli.la/2i31gr8"
+  },
+  {
+    category: "natal",
+    name: "Cascata natalina",
+    price: "R$ 63,97",
+    image: "./images/cascata-natalinaML.webp",
+    imageAlt: "Cascata decorativa natalina",
+    store: "mercado-livre",
+    url: "https://meli.la/1mhfkUu"
   }
 ];

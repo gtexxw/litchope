@@ -59,9 +59,9 @@ h2 span { color: #72736e; }
 .product-title-row { display: flex; align-items: start; justify-content: space-between; gap: 12px; padding-right: 29px; }
 .product-title-row h3 { margin: 0; font: 600 14px/1.5 "Manrope", sans-serif; letter-spacing: -.025em; }
 .product-price { flex: none; color: #4e4f4b; font-size: 12px; line-height: 1.6; white-space: nowrap; }
-.product-link { display: flex; align-items: center; justify-content: space-between; min-height: 46px; margin-top: 15px; padding: 0 14px; border: 1px solid #d8d7d0; background: transparent; text-decoration: none; font-size: 11px; font-weight: 600; transition: color .2s, background .2s, border-color .2s; }
-.product-link:hover { color: #fff; background: var(--ink); border-color: var(--ink); }
-.arrow { font-size: 15px; }
+.product-link { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 46px; margin-top: 15px; padding: 8px 14px; border: 1px solid #d8d7d0; background: transparent; text-decoration: none; transition: background .2s, border-color .2s; }
+.product-link:hover { background: var(--soft); border-color: #bcbcb4; }
+.product-link img { display: block; width: auto; max-width: 108px; height: 27px; object-fit: contain; }
 .source-link { display: inline-block; margin-top: 10px; color: var(--muted); font-size: 10px; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .product-number { position: absolute; top: 19px; right: 0; color: #a0a097; font-size: 9px; letter-spacing: .05em; }
 .site-footer { margin-top: 0; }
