@@ -74,16 +74,6 @@
     link.append(logo);
     details.append(link);
 
-    if (product.productUrl) {
-      const sourceLink = document.createElement("a");
-      sourceLink.className = "source-link";
-      sourceLink.href = product.productUrl;
-      sourceLink.target = "_blank";
-      sourceLink.rel = "sponsored noopener noreferrer";
-      sourceLink.textContent = "Acessar página do produto ↗";
-      details.append(sourceLink);
-    }
-
     const number = document.createElement("span");
     number.className = "product-number";
     number.textContent = String(index + 1).padStart(2, "0");
